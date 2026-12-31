@@ -95,12 +95,15 @@ button{touch-action:manipulation;outline:none}
 section{padding-top:48px;padding-bottom:88px}
 #next{font-size:.95rem;padding:5px 20px;margin-top:-1.5vh}
 #wishes{padding-bottom:128px}
+#post{top:calc(46px + env(safe-area-inset-top,0px));justify-content:flex-start;padding:12px 16px 40px}
+#post>*{flex-shrink:0}#post>:first-child{margin-top:auto}#post>:last-child{margin-bottom:auto}
+.paper{padding:44px 36px}
 </style></head><body>
 <canvas id="st"></canvas><canvas id="fw"></canvas>
 <main>
 <section class="show" id="home">
 <h1>The Sky Whale<br>Post</h1>
-<p class="to">A delivery for Maha</p>
+<p class="to">A delivery for Victor</p>
 <p>Once a year, a whale swims across the night, carrying wishes and letters. Tonight, it stops right above you.</p>
 <button class="whale" id="whale" aria-label="Tap the whale for fireworks">
 <svg viewBox="0 0 600 390">
@@ -130,7 +133,7 @@ section{padding-top:48px;padding-bottom:88px}
 <div id="card" role="dialog" aria-modal="true"><div><h2 id="cname"></h2><p id="wish" aria-live="polite"></p><button class="go" id="keep">Keep this wish</button></div></div>
 </section>
 <section id="post">
-<h2 id="ttl">A Letter for Maha</h2>
+<h2 id="ttl">A Letter for Victor</h2>
 <button class="env" id="env" aria-label="Open the letter">
 <svg viewBox="0 0 360 270" style="overflow:visible"><defs><linearGradient id="e1" x1="0" y1="0" x2=".3" y2="1"><stop stop-color="#a8c8ff"/><stop offset=".45" stop-color="#5b6fd6"/><stop offset="1" stop-color="#2b2670"/></linearGradient><linearGradient id="e2" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff4fb"/><stop offset="1" stop-color="#b9a8f5"/></linearGradient></defs>
 <g transform="rotate(-5 180 150)"><rect x="50" y="35" width="260" height="150" rx="14" fill="#fffaf0"/><path d="M85 65h190M85 85h150" stroke="#b9a8d8" stroke-width="4" stroke-linecap="round"/>
@@ -144,18 +147,20 @@ section{padding-top:48px;padding-bottom:88px}
 <svg class="water" viewBox="0 0 400 600" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="aq" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f2feff"/><stop offset=".55" stop-color="#bfeefa"/><stop offset="1" stop-color="#c3c8ff"/></linearGradient></defs>
 <path fill="url(#aq)" stroke="#fff" stroke-width="3" d="M50 30C120 2 190 52 260 28S370 8 376 70C382 150 356 210 378 300S392 440 372 520C352 590 280 556 205 576S80 592 36 560C-2 520 34 430 20 340S4 200 22 130C32 80 10 46 50 30Z"><animate attributeName="d" dur="7s" repeatCount="indefinite" values="M50 30C120 2 190 52 260 28S370 8 376 70C382 150 356 210 378 300S392 440 372 520C352 590 280 556 205 576S80 592 36 560C-2 520 34 430 20 340S4 200 22 130C32 80 10 46 50 30Z;M46 42C116 46 180 8 256 30S376 30 372 92C360 170 392 230 372 310S362 440 380 512C372 588 290 590 212 566S86 556 40 572C8 530 12 440 28 355S38 215 20 140C6 78 4 30 46 42Z;M50 30C120 2 190 52 260 28S370 8 376 70C382 150 356 210 378 300S392 440 372 520C352 590 280 556 205 576S80 592 36 560C-2 520 34 430 20 340S4 200 22 130C32 80 10 46 50 30Z"/></path>
 <g fill="#fff" fill-opacity=".5" stroke="#fff"><circle cx="340" cy="70" r="12"/><circle cx="318" cy="52" r="5"/><circle cx="55" cy="525" r="9"/></g></svg>
-<p>Dear Maha, who made it to 2027,</p>
-<p>I watched you from above all year. Some days you ran, and some days you only held on. I counted both.</p>
-<p>Not every plan worked out, and that does not make your year a failure. Some things grow quietly.</p>
-<p>This year, be gentler with yourself. Keep close the people who feel like home, and try the one thing you kept postponing.</p>
-<p>Happy New Year. I will pass by again in twelve months, and I want to hear your story.</p>
-<p>With love,<br>The Whale Postman</p>
+<p>Dear Victor, who made it to 2027.</p>
+<p>I’ve known you for two years now, and honestly, getting to know you has been such a blessing in my life. I've seen you through so many things, witnessed your ups and downs, and watched you grow into the person you are today. I'm really proud of how far you've come.</p>
+<p>I know 2026 wasn't always easy for you. Maybe there were days when things felt a little too much, but look at you, you made it through everything. I hope you realize how well you've done, even on the days when you feel like you haven't done enough. I hope you carry all the lessons from 2026 and grow even stronger from them.</p>
+<p>As we step into 2027, i hope this year will be gentle with you, ay. I hope you find more reasons to smile, get closer to everything you've been dreaming of, and learn to be kinder to yourself, just as you always are to others. Please remember to put yourself first sometimes, baby. You deserve the same love and care that you so freely give to everyone else.</p>
+<p>The new year has arrived, and one of the things I hope for most is to keep having you by my side through it all. Thank you for being in my life, for making ordinary days feel a little more special, and for being someone i can always come back to. Your presence means more to me than i could ever properly explain.</p>
+<p>I don't know what 2027 has in store for us, but i hope we get to experience it together. More silly conversations, more little moments, more stories to tell, and more memories that we'll look back on someday. I'm so excited to hear everything this new year brings you, and i hope you'll always have someone to share both the good and difficult days with.</p>
+<p>Happy New Year, my love. Here's to another year of growing, learning, and being there for each other. I hope we get to make it through another year together, and many more after that.</p>
+<p>With all my love,<br>Hilgard.</p>
 <button class="go" id="again">Relive the night</button>
 </article>
 </section>
 </main>
 <button id="snd">Sound on</button>
-<footer>by @ganggers</footer>
+<footer>by Hilgard</footer>
 <script>
 const W=[["Courage","May you knock on the door you have only been staring at.","#ff9db4"],["Peace","May your nights be soft again, and your sleep deep.","#7ce8dc"],["Fortune","May good things find you, even from places you never expected.","#ffd27a"],["Health","May your body stay strong enough to carry every dream you chase.","#b6f09a"],["Love","May you be loved in a way that never leaves you guessing.","#d3a8ff"],["Wonder","May one day in 2027 be so lovely that you wish to live it twice.","#93c5ff"]];
 const calm=matchMedia('(prefers-reduced-motion: reduce)').matches,$=i=>document.getElementById(i),c=$('fw'),x=c.getContext('2d'),s=$('st'),y=s.getContext('2d');
@@ -184,7 +189,7 @@ const show=id=>document.querySelectorAll('section').forEach(e=>e.classList.toggl
 $('whale').onclick=()=>{many();show('wishes')};
 const got=new Set();
 $('next').onclick=()=>show('post');
-$('again').onclick=()=>{got.clear();$('ttl').textContent='A Letter for Maha';$('post').classList.remove('open');$('next').classList.remove('ready');$('sky').classList.remove('full');document.querySelectorAll('.lamp,#sky circle').forEach(j=>j.classList.remove('done','lit'));show('home')};
+$('again').onclick=()=>{got.clear();$('ttl').textContent='A Letter for Victor';$('post').classList.remove('open');$('next').classList.remove('ready');$('sky').classList.remove('full');document.querySelectorAll('.lamp,#sky circle').forEach(j=>j.classList.remove('done','lit'));show('home')};
 $('snd').onclick=()=>{mute=!mute;$('snd').textContent=mute?'Sound off':'Sound on'};
 addEventListener('click',e=>{if(!e.target.closest('button,#card'))boom(e.clientX,e.clientY)});
 const pos=[[17,0],[50,8],[83,0],[17,52],[50,58],[83,50]],pts=[[20,60],[80,25],[165,30],[225,62],[280,30],[270,75]];
@@ -202,5 +207,18 @@ b.innerHTML=`<svg viewBox="0 0 120 160"><defs><radialGradient id="g${i}" cx=".5"
 <path d="M24 40Q30 18 50 13" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"/></g></svg><span>${n}</span>`;
 b.onclick=()=>{cur=[b,n,i];$('cname').textContent=n;$('wish').textContent=t;$('card').style.setProperty('--c',col);$('card').classList.add('on');boom(innerWidth/2,innerHeight*.25,col);$('keep').focus()};$('sea').append(b)});
 $('keep').onclick=()=>{const[b,n,i]=cur;$('card').classList.remove('on');b.classList.add('done');stars[i].classList.add('lit');got.add(n);if(got.size===6){$('sky').classList.add('full');$('next').classList.add('ready');many()}};
-$('env').onclick=()=>{$('ttl').textContent='Happy New Year 2027, Maha';$('post').classList.add('open');many()};
+$('env').onclick=()=>{$('ttl').textContent='Happy New Year 2027, Victor';$('post').classList.add('open');many()};
+/* air bergelombang: ukuran gelombang tetap dalam piksel, jadi teks tidak terpotong */
+const paper=document.querySelector('.paper'),water=paper.querySelector('.water'),wp=water.querySelector('path'),bub=water.querySelectorAll('circle');
+wp.replaceChildren();
+(function flow(T=0){const w=paper.offsetWidth,h=paper.offsetHeight;if(w){
+const t=calm?0:T/900,n=(a,b,side)=>Array.from({length:Math.ceil(a/b)},(_,i)=>i/Math.ceil(a/b)),
+o=(u,k)=>12+7*Math.sin(u/45+t+k),pts=[];
+for(const u of n(w,12))pts.push([u*w,o(u*w,0)]);
+for(const u of n(h,12))pts.push([w-o(u*h,2),u*h]);
+for(const u of n(w,12))pts.push([w-u*w,h-o(u*w,4)]);
+for(const u of n(h,12))pts.push([o(u*h,1),h-u*h]);
+water.setAttribute('viewBox','0 0 '+w+' '+h);wp.setAttribute('d','M'+pts.map(q=>q.map(v=>v.toFixed(1))).join('L')+'Z');
+[[w-40,52],[w-62,34],[42,h-48]].forEach(([x,y],i)=>{bub[i].setAttribute('cx',x);bub[i].setAttribute('cy',y)})}
+requestAnimationFrame(flow)})();
 </script></body></html>
